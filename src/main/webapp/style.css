@@ -1,0 +1,12 @@
+*{
+	margin: 2;
+	padding:2;
+}
+.bg-custom {
+	background-color: #303f9f;
+}
+.navbar .nav-item:hover .nav-link{
+	background-color: #0000a0;
+	color: #004080;
+	border-radius: 15px;
+}

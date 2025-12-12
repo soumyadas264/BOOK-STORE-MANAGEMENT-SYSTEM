@@ -1,0 +1,55 @@
+<%@ page language="java" contentType="text/html; charset=ISO-8859-1"
+	pageEncoding="ISO-8859-1"%>
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="ISO-8859-1">
+<title>Edit Address</title>
+<%@ include file="allCss.jsp"%>
+</head>
+<body style="background-color: #f0f1f2;">
+	<%@include file="navbar.jsp"%>
+
+	<div class="container">
+		<div class=" mt-2">
+			<div class="col-md-4 offset-md-4">
+				<div class="card">
+					<div class="card-body">
+						<form action="">
+							<div class="form-row">
+								
+								<div class="form-group col-md-6">
+									<label for="inputPassword4">Address</label> <input type="text"
+										class="form-control" id="inputEmail4">
+								</div>
+								<div class="form-group col-md-6">
+									<label for="inputPassword4">Landmark</label> <input type="text"
+										class="form-control" id="inputEmail4">
+								</div>
+							</div>
+							<div class="form-row">
+								<div class="form-group col-md-4">
+									<label for="inputPassword4">City</label> <input type="text"
+										class="form-control" id="inputEmail4">
+								</div>
+								<div class="form-group col-md-4">
+									<label for="inputPassword4">State</label> <input type="text"
+										class="form-control" id="inputEmail4">
+								</div>
+								<div class="form-group col-md-4">
+									<label for="inputPassword4">Pincode</label> <input type="text"
+										class="form-control" id="inputEmail4">
+								</div>
+							</div>
+							
+							<div class="text-center">
+							<button class="btn btn-primary text-white">Add Address</button>
+							</div>
+						</form>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</body>
+</html>
